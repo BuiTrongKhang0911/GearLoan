@@ -1,0 +1,11 @@
+**/node_modules
+**/dist
+**/.env
+**/.env.*
+.git
+.github
+test-results
+playwright-report
+coverage
+docs/screenshots
+docs/blueprint.md

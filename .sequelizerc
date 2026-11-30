@@ -1,0 +1,6 @@
+const path = require("node:path");
+module.exports = {
+  config: path.resolve("backend/database/config.cjs"),
+  "migrations-path": path.resolve("backend/database/migrations"),
+  "seeders-path": path.resolve("backend/database/seeders"),
+};

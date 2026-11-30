@@ -1,0 +1,23 @@
+{
+  "name": "@gearloan/backend",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "6.0.0",
+    "express": "5.3.0",
+    "express-mysql-session": "3.0.3",
+    "express-rate-limit": "8.7.5",
+    "express-session": "1.19.0",
+    "helmet": "8.3.0",
+    "mysql2": "3.25.0",
+    "sequelize": "6.37.8",
+    "swagger-ui-express": "5.0.1",
+    "winston": "3.19.0",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  }
+}

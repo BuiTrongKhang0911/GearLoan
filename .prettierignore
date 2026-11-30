@@ -1,0 +1,6 @@
+package-lock.json
+docs/blueprint.md
+dist/
+test-results/
+playwright-report/
+coverage/
