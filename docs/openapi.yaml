@@ -446,7 +446,6 @@ paths:
                   description: 72-byte UTF-8 limit.
                 isActive:
                   type: boolean
-              required: []
               additionalProperties: false
               minProperties: 1
       responses:
@@ -982,7 +981,6 @@ paths:
                     - READY
                     - MAINTENANCE
                     - RETIRED
-              required: []
               additionalProperties: false
               minProperties: 1
       responses:

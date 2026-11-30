@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, NavLink, Outlet, useLocation } from "react-router-dom";
 import {
   Boxes,
@@ -33,6 +33,24 @@ export function Layout() {
   const { user, setUser } = useAuth();
   const location = useLocation();
   const [open, setOpen] = useState(false);
+  const drawer = useRef(null);
+  const menuButton = useRef(null);
+  useEffect(() => {
+    if (!open) return;
+    const dialog = drawer.current;
+    const trigger = menuButton.current;
+    const mobile = window.matchMedia("(max-width: 800px)");
+    const closeOnDesktop = () => {
+      if (!mobile.matches) setOpen(false);
+    };
+    dialog.showModal();
+    mobile.addEventListener("change", closeOnDesktop);
+    return () => {
+      mobile.removeEventListener("change", closeOnDesktop);
+      dialog.close();
+      if (trigger?.isConnected) trigger.focus();
+    };
+  }, [open]);
   const [signOut, setSignOut] = useState({ busy: false, error: null });
   const admin = user.role === "ADMIN";
   const links = [
@@ -52,31 +70,23 @@ export function Layout() {
         location.pathname === path ||
         (path !== "/" && location.pathname.startsWith(path + "/")),
     );
-  return (
-    <div className="shell">
-      <a className="skip-link" href="#main">
-        Skip to content
-      </a>
-      {open && (
-        <button
-          className="nav-scrim"
-          aria-label="Close menu"
-          onClick={() => setOpen(false)}
-        />
-      )}
-      <aside className={"sidebar " + (open ? "sidebar-open" : "")}>
+  function navigation(mobile = false) {
+    return (
+      <>
         <div className="sidebar-head">
           <Link to="/" onClick={() => setOpen(false)}>
             <Brand />
           </Link>
-          <button
-            type="button"
-            className="icon-button mobile-only"
-            aria-label="Close navigation"
-            onClick={() => setOpen(false)}
-          >
-            <X size={20} />
-          </button>
+          {mobile && (
+            <button
+              type="button"
+              className="icon-button"
+              aria-label="Close navigation"
+              onClick={() => setOpen(false)}
+            >
+              <X size={20} />
+            </button>
+          )}
         </div>
         <nav aria-label="Main navigation">
           {links.map(([to, name, Icon]) => (
@@ -91,13 +101,49 @@ export function Layout() {
             </NavLink>
           ))}
         </nav>
-      </aside>
+      </>
+    );
+  }
+  return (
+    <div className="shell">
+      <a className="skip-link" href="#main">
+        Skip to content
+      </a>
+      <aside className="sidebar desktop-sidebar">{navigation()}</aside>
+      {open && (
+        <dialog
+          ref={drawer}
+          className="sidebar sidebar-drawer"
+          aria-label="Navigation menu"
+          onCancel={(event) => {
+            event.preventDefault();
+            setOpen(false);
+          }}
+          onClick={(event) => {
+            if (event.target === event.currentTarget) {
+              const { left, right, top, bottom } =
+                event.currentTarget.getBoundingClientRect();
+              if (
+                event.clientX < left ||
+                event.clientX > right ||
+                event.clientY < top ||
+                event.clientY > bottom
+              )
+                setOpen(false);
+            }
+          }}
+        >
+          {navigation(true)}
+        </dialog>
+      )}
       <div className="workspace">
         <header className="topbar">
           <div className="breadcrumbs">
             <button
               className="icon-button mobile-only"
               aria-label="Open navigation"
+              ref={menuButton}
+              aria-haspopup="dialog"
               aria-expanded={open}
               onClick={() => setOpen(!open)}
             >

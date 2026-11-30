@@ -113,7 +113,14 @@ test("mobile navigation, browser refresh, cancellation, rejection, and role gate
     await login(admin, "admin");
     const gear = await addEquipment(admin);
     await login(member, "member");
-    await member.getByRole("button", { name: "Open navigation" }).click();
+    const menu = member.getByRole("button", { name: "Open navigation" });
+    await menu.press("Enter");
+    const drawer = member.getByRole("dialog", { name: "Navigation menu" });
+    await expect(drawer).toBeVisible();
+    await member.keyboard.press("Escape");
+    await expect(drawer).toBeHidden();
+    await expect(menu).toBeFocused();
+    await menu.click();
     await member
       .getByRole("navigation", { name: "Main navigation" })
       .getByRole("link", { name: "My loans" })

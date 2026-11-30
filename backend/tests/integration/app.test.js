@@ -111,7 +111,7 @@ test("a member can only create one simultaneous pending request", async () => {
     "DUPLICATE_PENDING_REQUEST",
   );
 });
-test("competing approvals approve once, then record checkout and damaged return atomically", async () => {
+test("concurrent approval, checkout, and return commit once per action", async () => {
   const id = await addItem();
   const [first, second] = await Promise.all([
     request(member, id).expect(201),
@@ -132,14 +132,27 @@ test("competing approvals approve once, then record checkout and damaged return 
   await change(admin, "patch", "/equipment/" + id, {
     operationalStatus: "MAINTENANCE",
   }).expect(409);
-  await perform(admin, approved.id, "CHECK_OUT").expect(200);
+  const checkout = await Promise.all([
+    perform(admin, approved.id, "CHECK_OUT"),
+    perform(admin, approved.id, "CHECK_OUT"),
+  ]);
+  expect(checkout.map((res) => res.status).sort()).toEqual([200, 409]);
   await perform(admin, approved.id, "RETURN_DAMAGED").expect(400);
-  const returned = await perform(
-    admin,
-    approved.id,
+  const returns = await Promise.all([
+    perform(admin, approved.id, "RETURN_DAMAGED", "Connector needs repair."),
+    perform(admin, approved.id, "RETURN_DAMAGED", "Connector needs repair."),
+  ]);
+  expect(returns.map((res) => res.status).sort()).toEqual([200, 409]);
+  const returned = returns.find((res) => res.status === 200);
+  const history = (
+    await get(admin, "/loans/" + approved.id + "/events").expect(200)
+  ).body.data;
+  expect(history.map(({ action }) => action)).toEqual([
+    "REQUESTED",
+    "APPROVE",
+    "CHECK_OUT",
     "RETURN_DAMAGED",
-    "Connector needs repair.",
-  ).expect(200);
+  ]);
   expect(returned.body.data).toMatchObject({
     status: "RETURNED",
     returnCondition: "DAMAGED",
@@ -149,6 +162,7 @@ test("competing approvals approve once, then record checkout and damaged return 
   ).toBe("MAINTENANCE");
   await perform(admin, approved.id, "RETURN_GOOD").expect(409);
   await perform(admin, otherLoan, "APPROVE").expect(409);
+  await request(member, id).expect(409);
   await perform(
     admin,
     otherLoan,
