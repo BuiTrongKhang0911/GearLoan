@@ -86,6 +86,18 @@ Integration and Playwright tests use the `gearloan_test` schema. Create `.env` w
 
 [GitHub Actions](.github/workflows/ci.yml) defines the check and Docker build workflow for pull requests and pushes to `main`.
 
+## Performance baseline
+
+| Area                   | Measured result                                                                 |
+| ---------------------- | ------------------------------------------------------------------------------- |
+| Loan contention        | 36 bursts at 10, 50 and 100 concurrent requests. One success per burst.         |
+| API load               | 7,200 requests across nine k6 runs. P95 7230.2 ms at 100,000 loans and 100 VUs. |
+| API integrity          | Zero unexpected errors and zero database consistency violations.                |
+| Vitest coverage        | 48.47% lines and 28.08% branches.                                               |
+| Lighthouse performance | Dashboard 88, Equipment catalog 100, Loan list 100.                             |
+
+See the [performance report](docs/performance.md) and [benchmark runner](benchmarks/README.md).
+
 ## Scope
 
 GearLoan serves one club. A request covers one physical item with a return deadline of up to 14 days. An administrator issues accounts. Members can cancel a pending request or reservation and submit a new request when needed.

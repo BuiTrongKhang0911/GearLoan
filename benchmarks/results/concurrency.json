@@ -1,0 +1,326 @@
+[
+  {
+    "n": 10,
+    "round": 1,
+    "action": "REQUEST",
+    "elapsedMs": 124,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 0
+  },
+  {
+    "n": 10,
+    "round": 1,
+    "action": "APPROVE",
+    "elapsedMs": 98,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 1
+  },
+  {
+    "n": 10,
+    "round": 1,
+    "action": "CHECK_OUT",
+    "elapsedMs": 77,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 2
+  },
+  {
+    "n": 10,
+    "round": 1,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 85,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 3
+  },
+  {
+    "n": 10,
+    "round": 2,
+    "action": "REQUEST",
+    "elapsedMs": 88,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 0
+  },
+  {
+    "n": 10,
+    "round": 2,
+    "action": "APPROVE",
+    "elapsedMs": 78,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 1
+  },
+  {
+    "n": 10,
+    "round": 2,
+    "action": "CHECK_OUT",
+    "elapsedMs": 76,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 2
+  },
+  {
+    "n": 10,
+    "round": 2,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 78,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 3
+  },
+  {
+    "n": 10,
+    "round": 3,
+    "action": "REQUEST",
+    "elapsedMs": 105,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 0
+  },
+  {
+    "n": 10,
+    "round": 3,
+    "action": "APPROVE",
+    "elapsedMs": 93,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 1
+  },
+  {
+    "n": 10,
+    "round": 3,
+    "action": "CHECK_OUT",
+    "elapsedMs": 82,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 2
+  },
+  {
+    "n": 10,
+    "round": 3,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 90,
+    "successes": 1,
+    "conflicts": 9,
+    "events": 3
+  },
+  {
+    "n": 50,
+    "round": 1,
+    "action": "REQUEST",
+    "elapsedMs": 338,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 0
+  },
+  {
+    "n": 50,
+    "round": 1,
+    "action": "APPROVE",
+    "elapsedMs": 277,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 1
+  },
+  {
+    "n": 50,
+    "round": 1,
+    "action": "CHECK_OUT",
+    "elapsedMs": 301,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 2
+  },
+  {
+    "n": 50,
+    "round": 1,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 336,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 3
+  },
+  {
+    "n": 50,
+    "round": 2,
+    "action": "REQUEST",
+    "elapsedMs": 344,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 0
+  },
+  {
+    "n": 50,
+    "round": 2,
+    "action": "APPROVE",
+    "elapsedMs": 275,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 1
+  },
+  {
+    "n": 50,
+    "round": 2,
+    "action": "CHECK_OUT",
+    "elapsedMs": 297,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 2
+  },
+  {
+    "n": 50,
+    "round": 2,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 300,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 3
+  },
+  {
+    "n": 50,
+    "round": 3,
+    "action": "REQUEST",
+    "elapsedMs": 340,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 0
+  },
+  {
+    "n": 50,
+    "round": 3,
+    "action": "APPROVE",
+    "elapsedMs": 304,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 1
+  },
+  {
+    "n": 50,
+    "round": 3,
+    "action": "CHECK_OUT",
+    "elapsedMs": 462,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 2
+  },
+  {
+    "n": 50,
+    "round": 3,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 250,
+    "successes": 1,
+    "conflicts": 49,
+    "events": 3
+  },
+  {
+    "n": 100,
+    "round": 1,
+    "action": "REQUEST",
+    "elapsedMs": 691,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 0
+  },
+  {
+    "n": 100,
+    "round": 1,
+    "action": "APPROVE",
+    "elapsedMs": 755,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 1
+  },
+  {
+    "n": 100,
+    "round": 1,
+    "action": "CHECK_OUT",
+    "elapsedMs": 739,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 2
+  },
+  {
+    "n": 100,
+    "round": 1,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 755,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 3
+  },
+  {
+    "n": 100,
+    "round": 2,
+    "action": "REQUEST",
+    "elapsedMs": 761,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 0
+  },
+  {
+    "n": 100,
+    "round": 2,
+    "action": "APPROVE",
+    "elapsedMs": 663,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 1
+  },
+  {
+    "n": 100,
+    "round": 2,
+    "action": "CHECK_OUT",
+    "elapsedMs": 780,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 2
+  },
+  {
+    "n": 100,
+    "round": 2,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 684,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 3
+  },
+  {
+    "n": 100,
+    "round": 3,
+    "action": "REQUEST",
+    "elapsedMs": 1048,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 0
+  },
+  {
+    "n": 100,
+    "round": 3,
+    "action": "APPROVE",
+    "elapsedMs": 726,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 1
+  },
+  {
+    "n": 100,
+    "round": 3,
+    "action": "CHECK_OUT",
+    "elapsedMs": 664,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 2
+  },
+  {
+    "n": 100,
+    "round": 3,
+    "action": "RETURN_GOOD",
+    "elapsedMs": 713,
+    "successes": 1,
+    "conflicts": 99,
+    "events": 3
+  }
+]

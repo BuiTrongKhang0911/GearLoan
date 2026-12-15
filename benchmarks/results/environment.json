@@ -1,0 +1,15 @@
+{
+  "startedAt": "2026-12-15T04:14:45.830Z",
+  "applicationCommit": "fd91e4c0d02fbfc1d0ba9a66c4720a26abe05372",
+  "host": {
+    "platform": "win32",
+    "release": "10.0.22631",
+    "cpu": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "logicalCpus": 12,
+    "ramBytes": 16831893504
+  },
+  "node": "v24.19.0",
+  "mysql": "8.4.13",
+  "mysqlImage": "sha256:8c233bad33d520a7aae1c1e619c3a9775f4a1ba2d463d692fada04ec7f40be00",
+  "k6": "k6.exe v1.5.0 (commit/7961cefa12, go1.25.5, windows/amd64)"
+}

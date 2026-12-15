@@ -1,0 +1,110 @@
+[
+  {
+    "path": "/",
+    "run": 1,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 88,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 3888.33755,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 48.5
+  },
+  {
+    "path": "/",
+    "run": 2,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 89,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 3778.69735,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 72
+  },
+  {
+    "path": "/",
+    "run": 3,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 87,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 3894.63505,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 145
+  },
+  {
+    "path": "/equipment",
+    "run": 1,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 908.0396000000001,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 18.5
+  },
+  {
+    "path": "/equipment",
+    "run": 2,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 918.2517,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 5.5
+  },
+  {
+    "path": "/equipment",
+    "run": 3,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 907.6325999999999,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 5
+  },
+  {
+    "path": "/loans",
+    "run": 1,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 906.9121,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 2.5
+  },
+  {
+    "path": "/loans",
+    "run": 2,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 906.4671000000001,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 2
+  },
+  {
+    "path": "/loans",
+    "run": 3,
+    "version": "13.8.0",
+    "agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+    "performance": 100,
+    "accessibility": 100,
+    "best-practices": 96,
+    "largest-contentful-paint": 906.7760000000001,
+    "cumulative-layout-shift": 0,
+    "total-blocking-time": 3.5
+  }
+]

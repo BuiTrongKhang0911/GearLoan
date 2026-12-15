@@ -20,7 +20,8 @@
     "db:test": "node scripts/prepare-test.cjs",
     "test:unit": "vitest run --project unit",
     "test:integration": "vitest run --project integration",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "benchmark": "node benchmarks/run.js"
   },
   "overrides": {
     "express-mysql-session": {
@@ -36,12 +37,15 @@
     "@testing-library/dom": "10.4.2",
     "@testing-library/react": "16.3.3",
     "@testing-library/user-event": "14.6.13",
+    "@vitest/coverage-v8": "5.1.2",
+    "chrome-launcher": "1.2.3",
     "concurrently": "10.0.7",
     "eslint": "9.39.5",
     "eslint-plugin-react": "7.37.5",
     "eslint-plugin-react-hooks": "7.1.1",
     "globals": "17.14.0",
     "jsdom": "31.0.1",
+    "lighthouse": "13.8.0",
     "prettier": "3.10.1",
     "sequelize-cli": "6.6.5",
     "supertest": "7.3.2",
